@@ -1,0 +1,11 @@
+reference,date,description,amount
+TXN-1001,2026-10-01,Customer payment,1250.00
+TXN-1002,2026-10-02,Equipment supplies,425.75
+TXN-1003,2026-10-03,Service revenue,980.00
+TXN-1004,2026-10-04,Office rent,2100.00
+TXN-1005,2026-10-05,Travel reimbursement,315.20
+TXN-1006,2026-10-06,Software subscription,89.99
+TXN-1007,2026-10-07,Vendor payment,650.00
+TXN-1007,2026-10-07,Duplicate vendor payment,650.00
+TXN-1008,2026-10-08,Consulting revenue,1750.00
+TXN-1009,2026-10-09,Utilities,240.50
