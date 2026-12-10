@@ -1,0 +1,10 @@
+reference,date,description,amount
+TXN-1001,2026-10-01,ACH deposit,1250.00
+TXN-1002,2026-10-02,Card purchase,425.75
+TXN-1003,2026-10-03,Deposit,980.00
+TXN-1004,2026-10-04,ACH debit rent,2100.00
+TXN-1005,2026-10-05,Reimbursement,315.20
+TXN-1006,2026-10-06,Monthly software,89.99
+TXN-1007,2026-10-07,Vendor payment,650.00
+TXN-1010,2026-10-10,Unrecorded bank fee,35.00
+TXN-1008,2026-10-08,Deposit,1700.00
